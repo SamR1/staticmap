@@ -3,7 +3,7 @@
 Static Map 3 is a fork of [Static Map](https://github.com/komoot/staticmap), a small, python-based library for creating map images with lines and markers.\
 The main purpose of this fork is to fix error handling on tile requests, to allow interrupting the execution (see [PR](https://github.com/komoot/staticmap/pull/39) on the original repository).
 
-Changes since the fork are detailed in [CHANGELOG.md](CHANGELOG.md).
+Changes since the fork are detailed in [CHANGELOG.md](https://github.com/SamR1/staticmap/blob/main/CHANGELOG.md).
 
 ## Example
 ```python
@@ -16,7 +16,7 @@ image.save('map.png')
 ```
 This will create a 300px x 400px map with a blue line drawn from Berlin to Paris.
 
-![Map with Line from Berlin to Paris](/samples/berlin_paris.png?raw=true)
+![Map with Line from Berlin to Paris](https://raw.githubusercontent.com/SamR1/staticmap/refs/heads/main/samples/berlin_paris.png?raw=true)
 
 
 ## Installation
@@ -112,7 +112,7 @@ image = m.render(zoom=5)
 image.save('marker.png')
 ```
 
-![Position IconMarker on a Map](/samples/marker.png?raw=true)
+![Position IconMarker on a Map](https://raw.githubusercontent.com/SamR1/staticmap/refs/heads/main/samples/marker.png?raw=true)
 
 #### Show Ferry Connection
 
@@ -132,7 +132,7 @@ image = m.render()
 image.save('ferry.png')
 ```
 
-![Ferry Connection Shown on a Map](/samples/ferry.png?raw=true)
+![Ferry Connection Shown on a Map](https://raw.githubusercontent.com/SamR1/staticmap/refs/heads/main/samples/ferry.png?raw=true)
 
 #### Show Icon Marker
 
@@ -152,7 +152,7 @@ image = m.render()
 image.save('icons.png')
 ```
 
-![Ferry Connection Shown on a Map](/samples/icons.png?raw=true)
+![Ferry Connection Shown on a Map](https://raw.githubusercontent.com/SamR1/staticmap/refs/heads/main/samples/icons.png?raw=true)
 
 ### Alternatives
 With [papermap](https://github.com/sgraaf/papermap) there is also a spin-off project dedicated to print maps.
