@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 0.2.1 - 2026-11-29
+
+### Added
+
+- [#7](https://github.com/SamR1/staticmap/pull/7) Add support for Python 3.15
+- [24f2a88](https://github.com/SamR1/staticmap/commit/24f2a88ff9e327d424b4831e5ad7486955505bb8) Add workflow to publish package on PyPI
+
 ## Version 0.2.0 - 2026-03-16
 
 ### Added
